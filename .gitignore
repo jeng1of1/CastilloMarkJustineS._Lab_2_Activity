@@ -1,0 +1,4 @@
+password.txt
+secret.txt
+*.env
+private/
